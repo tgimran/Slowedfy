@@ -1,6 +1,6 @@
 // Auto-generated Slowedfy Master Library from Google Drive Folder: 194R85uwyR_UyKRn6RC9xGsmN87kNC4bF
-// Total Tracks: 124 (Newest Uploads First)
-// Verified at: 2026-11-28T03:15:05.683Z
+// Total Tracks: 125 (Newest Uploads First)
+// Verified at: 2026-11-29T09:15:16.110Z
 
 export interface PlaylistItem {
   id: string;
@@ -37,6 +37,25 @@ export const AESTHETIC_ARTWORKS: string[] = [
 ];
 
 export const OFFICIAL_PLAYLIST: PlaylistItem[] = [
+  {
+    "id": "1R1rzQtsi32YIjtM5M6BY1QLqYdDVb1nX",
+    "originalFilename": "Hai Dil Ye Mera│Arijit Singh│Mithoon│(Slowed + Reverb) By Beat Badge × Slowedfy.mp3",
+    "title": "Hai Dil Ye Mera│Arijit Singh│Mithoon│(Slowed + Reverb) By Beat Badge × Slowedfy",
+    "artist": "Beat Badge x Slowedfy",
+    "album": "Slowed & Reverb Master Collection",
+    "duration": "04:46",
+    "seconds": 286,
+    "format": "MP3",
+    "quality": "320 kbps HQ Audio",
+    "size": "5.4 MB",
+    "date": "29 Nov 2026",
+    "uploadTime": 1795943529158,
+    "streamUrl": "/api/stream?id=1R1rzQtsi32YIjtM5M6BY1QLqYdDVb1nX",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1R1rzQtsi32YIjtM5M6BY1QLqYdDVb1nX&export=download",
+    "thumb": "/covers/thumbs/1R1rzQtsi32YIjtM5M6BY1QLqYdDVb1nX.jpg",
+    "hdThumb": "/covers/1R1rzQtsi32YIjtM5M6BY1QLqYdDVb1nX.jpg",
+    "isPremiere": false
+  },
   {
     "id": "15miYQqWHtinuxvEfe9lTOdeakARUJ6wh",
     "originalFilename": "Tum Ho Toh│Vishal Mishra│Hansika Pareek│Raj Shekhar│(Slowed + Reverb) By Beat Badge × Slowedfy.mp3",
