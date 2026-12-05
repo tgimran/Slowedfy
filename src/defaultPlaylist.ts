@@ -1,6 +1,6 @@
 // Auto-generated Slowedfy Master Library from Google Drive Folder: 194R85uwyR_UyKRn6RC9xGsmN87kNC4bF
-// Total Tracks: 125 (Newest Uploads First)
-// Verified at: 2026-11-29T09:15:16.110Z
+// Total Tracks: 126 (Newest Uploads First)
+// Verified at: 2026-12-05T07:35:00.000Z
 
 export interface PlaylistItem {
   id: string;
@@ -37,6 +37,25 @@ export const AESTHETIC_ARTWORKS: string[] = [
 ];
 
 export const OFFICIAL_PLAYLIST: PlaylistItem[] = [
+  {
+    "id": "1GDKV2rFNws80mwEor3G3Jfk0ZqJhO_Ml",
+    "originalFilename": "Hadh Se│Jubin Nautiyal│Aditya Dev│Rahul Mishra│Prince Dubey│(Slowed + Reverb) By Beat Badge × Slowedfy.mp3",
+    "title": "Hadh Se│Jubin Nautiyal│Aditya Dev│Rahul Mishra│Prince Dubey│(Slowed + Reverb) By Beat Badge × Slowedfy",
+    "artist": "Beat Badge x Slowedfy",
+    "album": "Slowed & Reverb Master Collection",
+    "duration": "03:59",
+    "seconds": 239,
+    "format": "MP3",
+    "quality": "320 kbps HQ Audio",
+    "size": "3.9 MB",
+    "date": "5 Dec 2026",
+    "uploadTime": 1796440032843,
+    "streamUrl": "/api/stream?id=1GDKV2rFNws80mwEor3G3Jfk0ZqJhO_Ml",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1GDKV2rFNws80mwEor3G3Jfk0ZqJhO_Ml&export=download",
+    "thumb": "/covers/thumbs/1GDKV2rFNws80mwEor3G3Jfk0ZqJhO_Ml.jpg",
+    "hdThumb": "/covers/1GDKV2rFNws80mwEor3G3Jfk0ZqJhO_Ml.jpg",
+    "isPremiere": false
+  },
   {
     "id": "1R1rzQtsi32YIjtM5M6BY1QLqYdDVb1nX",
     "originalFilename": "Hai Dil Ye Mera│Arijit Singh│Mithoon│(Slowed + Reverb) By Beat Badge × Slowedfy.mp3",

@@ -1286,22 +1286,25 @@ async function startServer() {
     res.sendFile(path.join(process.cwd(), "public", "robots.txt"));
   });
 
-  // Serve static public assets (manifest, sw, icons, logo)
-  app.use(express.static(path.join(process.cwd(), "public")));
-
   // Manifest route with correct content-type
   app.get(["/manifest.json", "/manifest.webmanifest"], (_req, res) => {
     res.setHeader("Content-Type", "application/manifest+json");
     res.sendFile(path.join(process.cwd(), "public", "manifest.json"));
   });
 
-  // Service Worker explicit route with proper headers
+  // Service Worker explicit route with proper headers (registered before express.static so no-cache applies)
   app.get("/sw.js", (_req, res) => {
     res.setHeader("Service-Worker-Allowed", "/");
-    res.setHeader("Content-Type", "application/javascript");
+    res.setHeader("Content-Type", "application/javascript; charset=utf-8");
+    res.setHeader("Cache-Control", "no-store, no-cache, must-revalidate, proxy-revalidate");
+    res.setHeader("Pragma", "no-cache");
+    res.setHeader("Expires", "0");
     const swPath = path.join(process.cwd(), "public", "sw.js");
     res.sendFile(swPath);
   });
+
+  // Serve static public assets (icons, logo, covers, etc.)
+  app.use(express.static(path.join(process.cwd(), "public")));
 
   // Dynamic origin resolver so WhatsApp, Facebook, Instagram, Twitter/X scrapers receive absolute preview URLs
   const getHtmlWithDynamicOrigin = (req: express.Request, rawHtml: string): string => {
@@ -1331,7 +1334,12 @@ async function startServer() {
         let template = fs.readFileSync(templatePath, "utf-8");
         template = await vite.transformIndexHtml(req.originalUrl, template);
         const finalHtml = getHtmlWithDynamicOrigin(req, template);
-        res.status(200).set({ "Content-Type": "text/html; charset=utf-8" }).send(finalHtml);
+        res.status(200).set({
+          "Content-Type": "text/html; charset=utf-8",
+          "Cache-Control": "no-store, no-cache, must-revalidate, proxy-revalidate",
+          "Pragma": "no-cache",
+          "Expires": "0",
+        }).send(finalHtml);
       } catch (e: any) {
         vite.ssrFixStacktrace(e);
         next(e);
@@ -1348,7 +1356,12 @@ async function startServer() {
         const distIndexPath = path.join(distPath, "index.html");
         let template = fs.readFileSync(distIndexPath, "utf-8");
         const finalHtml = getHtmlWithDynamicOrigin(req, template);
-        res.status(200).set({ "Content-Type": "text/html; charset=utf-8" }).send(finalHtml);
+        res.status(200).set({
+          "Content-Type": "text/html; charset=utf-8",
+          "Cache-Control": "no-store, no-cache, must-revalidate, proxy-revalidate",
+          "Pragma": "no-cache",
+          "Expires": "0",
+        }).send(finalHtml);
       } catch (e) {
         next(e);
       }

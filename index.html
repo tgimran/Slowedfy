@@ -94,7 +94,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <link rel="apple-touch-icon-precomposed" sizes="180x180" href="/apple-touch-icon-precomposed.png" />
   <link rel="preconnect" href="/api/stream" />
-  <link rel="preload" as="fetch" href="/api/stream?id=1R1rzQtsi32YIjtM5M6BY1QLqYdDVb1nX" crossorigin="anonymous" />
+  <link rel="preload" as="fetch" href="/api/stream?id=1GDKV2rFNws80mwEor3G3Jfk0ZqJhO_Ml" crossorigin="anonymous" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
@@ -3228,6 +3228,25 @@
       box-sizing: border-box;
     }
 
+    .toast-icon-badge.has-premium-svg {
+      padding: 0;
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.08) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.34);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.42), inset 0 1px 1px rgba(255, 255, 255, 0.45);
+    }
+
+    .toast-icon-badge.has-premium-svg.is-playing-state {
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.42), 0 0 10px var(--accent-glow, rgba(251, 146, 60, 0.35)), inset 0 1px 1px rgba(255, 255, 255, 0.45);
+    }
+
+    .toast-icon-badge svg.toast-premium-svg {
+      width: 13px;
+      height: 13px;
+      display: block;
+      flex-shrink: 0;
+      filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.48));
+    }
+
     #toast-text {
       white-space: nowrap;
       overflow: hidden;
@@ -3303,9 +3322,9 @@
         </button>
 
         <!-- Active Playlist Count -->
-        <div class="glass-btn pill-counter" id="playlist-badge-top" role="status" title="Slowedfy Library (125 Tracks)" aria-label="125 Tracks in Slowedfy Library">
+        <div class="glass-btn pill-counter" id="playlist-badge-top" role="status" title="Slowedfy Library (126 Tracks)" aria-label="126 Tracks in Slowedfy Library">
           <div class="pulse-dot"></div>
-          <span id="header-song-count" class="pill-count-num">125</span>
+          <span id="header-song-count" class="pill-count-num">126</span>
           <span class="pill-music-symbol" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
               <defs>
@@ -3348,7 +3367,7 @@
               <span class="pulse-live-dot"></span>
               <span id="hero-premiere-text">PREMIERE</span>
             </div>
-            <img id="main-artwork-img" class="artwork-img" src="/covers/1R1rzQtsi32YIjtM5M6BY1QLqYdDVb1nX.jpg" alt="Hai Dil Ye Mera│Arijit Singh│Mithoon" width="440" height="440" loading="eager" decoding="async" />
+            <img id="main-artwork-img" class="artwork-img" src="/covers/1GDKV2rFNws80mwEor3G3Jfk0ZqJhO_Ml.jpg" alt="Hadh Se│Jubin Nautiyal│Aditya Dev│Rahul Mishra│Prince Dubey" width="440" height="440" loading="eager" decoding="async" />
             
             <!-- Minimal Compact Media Mode Toggle (Audio / Video) -->
             <div class="artwork-top-bar" id="artwork-top-bar" style="display: none !important;">
@@ -3392,7 +3411,7 @@
               <span class="tagline-text" id="hero-tagline-text">NOW PLAYING</span>
             </span>
           </div>
-          <h1 class="hero-song-title" id="hero-title">Hai Dil Ye Mera│Arijit Singh│Mithoon│(Slowed + Reverb) By Beat Badge × Slowedfy</h1>
+          <h1 class="hero-song-title" id="hero-title">Hadh Se│Jubin Nautiyal│Aditya Dev│Rahul Mishra│Prince Dubey│(Slowed + Reverb) By Beat Badge × Slowedfy</h1>
           <div class="hero-headphone-tip">
             <strong>🎧 Use Headphone For Better Experience 🎧</strong>
           </div>
@@ -3407,7 +3426,7 @@
           <div class="playlist-card-header">
             <div class="playlist-title-wrap">
               <span class="playlist-title" id="playlist-display-title">Slowedfy Playlist</span>
-              <span class="playlist-count-badge" id="playlist-count-label">125 Songs</span>
+              <span class="playlist-count-badge" id="playlist-count-label">126 Songs</span>
             </div>
             <div class="sync-actions-wrap" style="display: flex; align-items: center; gap: 6px;">
               <button type="button" class="glass-btn" id="publish-playlist-btn" title="Update Playlist & Publish New Songs to Website" style="display: none !important; font-size: 0.73rem; padding: 4px 10px; height: 26px; gap: 5px; color: var(--accent-cyan); border-color: rgba(78, 226, 236, 0.4); background: rgba(78, 226, 236, 0.12);" hidden>
@@ -3587,10 +3606,10 @@
           </button>
           <div class="dock-track-info">
             <div class="dock-thumb-box">
-              <img id="dock-thumb-img" class="dock-thumb" src="/covers/thumbs/1R1rzQtsi32YIjtM5M6BY1QLqYdDVb1nX.jpg" alt="Hai Dil Ye Mera│Arijit Singh│Mithoon" width="46" height="46" loading="eager" decoding="async" />
+              <img id="dock-thumb-img" class="dock-thumb" src="/covers/thumbs/1GDKV2rFNws80mwEor3G3Jfk0ZqJhO_Ml.jpg" alt="Hadh Se│Jubin Nautiyal│Aditya Dev│Rahul Mishra│Prince Dubey" width="46" height="46" loading="eager" decoding="async" />
             </div>
             <div class="dock-text">
-              <div class="dock-title" id="dock-song-title">Hai Dil Ye Mera│Arijit Singh│Mithoon│(Slowed + Reverb) By Beat Badge × Slowedfy</div>
+              <div class="dock-title" id="dock-song-title">Hadh Se│Jubin Nautiyal│Aditya Dev│Rahul Mishra│Prince Dubey│(Slowed + Reverb) By Beat Badge × Slowedfy</div>
               <div class="dock-artist" id="dock-song-artist">Beat Badge x Slowedfy</div>
             </div>
           </div>
@@ -3997,6 +4016,25 @@
     
     // Curated rich fallback collection representing the Slowed & Reverb genre with real YouTube video IDs & high-res artwork
     const OFFICIAL_PLAYLIST = [
+  {
+    "id": "1GDKV2rFNws80mwEor3G3Jfk0ZqJhO_Ml",
+    "originalFilename": "Hadh Se│Jubin Nautiyal│Aditya Dev│Rahul Mishra│Prince Dubey│(Slowed + Reverb) By Beat Badge × Slowedfy.mp3",
+    "title": "Hadh Se│Jubin Nautiyal│Aditya Dev│Rahul Mishra│Prince Dubey│(Slowed + Reverb) By Beat Badge × Slowedfy",
+    "artist": "Beat Badge x Slowedfy",
+    "album": "Slowed & Reverb Master Collection",
+    "duration": "03:59",
+    "seconds": 239,
+    "format": "MP3",
+    "quality": "320 kbps HQ Audio",
+    "size": "3.9 MB",
+    "date": "5 Dec 2026",
+    "uploadTime": 1796440032843,
+    "streamUrl": "/api/stream?id=1GDKV2rFNws80mwEor3G3Jfk0ZqJhO_Ml",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1GDKV2rFNws80mwEor3G3Jfk0ZqJhO_Ml&export=download",
+    "thumb": "/covers/thumbs/1GDKV2rFNws80mwEor3G3Jfk0ZqJhO_Ml.jpg",
+    "hdThumb": "/covers/1GDKV2rFNws80mwEor3G3Jfk0ZqJhO_Ml.jpg",
+    "isPremiere": false
+  },
   {
     "id": "1R1rzQtsi32YIjtM5M6BY1QLqYdDVb1nX",
     "originalFilename": "Hai Dil Ye Mera│Arijit Singh│Mithoon│(Slowed + Reverb) By Beat Badge × Slowedfy.mp3",
@@ -6734,10 +6772,32 @@
     /* ==========================================================================
        TOAST NOTIFICATIONS
        ========================================================================== */
+    const TOAST_PLAYBACK_PREMIUM_SVGS = {
+      // Song Playing -> Premium Pause (⏸️) icon
+      playing: '<svg class="toast-premium-svg" viewBox="0 0 24 24" fill="none" aria-hidden="true"><defs><linearGradient id="slowedfy-notif-pause-grad" x1="4" y1="3" x2="20" y2="21" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ffffff"/><stop offset="55%" stop-color="#ffe4d6"/><stop offset="100%" stop-color="var(--accent-cyan, #fb923c)"/></linearGradient></defs><rect x="5.5" y="4" width="4.6" height="16" rx="2.1" fill="url(#slowedfy-notif-pause-grad)"/><rect x="13.9" y="4" width="4.6" height="16" rx="2.1" fill="url(#slowedfy-notif-pause-grad)"/></svg>',
+      // Song Paused -> Premium Play (▶️) icon
+      paused: '<svg class="toast-premium-svg" viewBox="0 0 24 24" fill="none" aria-hidden="true"><defs><linearGradient id="slowedfy-notif-play-grad" x1="6" y1="3" x2="20" y2="21" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#ffffff"/><stop offset="65%" stop-color="#f3f4f6"/><stop offset="100%" stop-color="#d1d5db"/></linearGradient></defs><path d="M7.2 5.45C7.2 4.52 8.21 3.95 9.01 4.42L19.15 10.97C19.91 11.44 19.91 12.56 19.15 13.03L9.01 19.58C8.21 20.05 7.2 19.48 7.2 18.55V5.45Z" fill="url(#slowedfy-notif-play-grad)"/></svg>'
+    };
+
     let toastTimeout = null;
     function showToast(message, icon = "✨") {
       DOM.toastText.textContent = message;
-      DOM.toastIcon.textContent = icon;
+      const normalizedMsg = typeof message === 'string' ? message.trim().toLowerCase() : '';
+      const isPlayingNotif = normalizedMsg === 'playing' || icon === 'playing-pause' || icon === '▐▐';
+      const isPausedNotif = normalizedMsg === 'paused' || icon === 'paused-play' || icon === '‣';
+
+      if (isPlayingNotif) {
+        DOM.toastIcon.innerHTML = TOAST_PLAYBACK_PREMIUM_SVGS.playing;
+        DOM.toastIcon.classList.add('has-premium-svg', 'is-playing-state');
+      } else if (isPausedNotif) {
+        DOM.toastIcon.innerHTML = TOAST_PLAYBACK_PREMIUM_SVGS.paused;
+        DOM.toastIcon.classList.add('has-premium-svg');
+        DOM.toastIcon.classList.remove('is-playing-state');
+      } else {
+        DOM.toastIcon.classList.remove('has-premium-svg', 'is-playing-state');
+        DOM.toastIcon.textContent = icon;
+      }
+
       DOM.toast.classList.add('show');
       if (toastTimeout) clearTimeout(toastTimeout);
       toastTimeout = setTimeout(() => {
@@ -7377,11 +7437,17 @@
                 return;
               }
               DOM.audioEngine.play().then(() => {
+                if (state.userInitiatedPause || DOM.audioEngine.paused) {
+                  state.isPlaying = false;
+                  updatePlayPauseBtnUI(false);
+                  return;
+                }
                 state.isPlaying = true;
                 updatePlayPauseBtnUI(true);
                 this.updateMetadata();
                 this.updatePlaybackState('playing');
                 this.updatePositionState(true);
+                showToast("Playing", "playing-pause");
               }).catch(() => {
                 playTrackAtIndex(state.currentIndex, true);
               });
@@ -7400,6 +7466,7 @@
               updatePlayPauseBtnUI(false);
               this.updatePlaybackState('paused');
               this.updatePositionState(true);
+              showToast("Paused", "paused-play");
             } else if (state.isPlaying) {
               togglePlayPause();
             }
@@ -7671,25 +7738,41 @@
       const isDriveAudio = curTrack && (curTrack.streamUrl || curTrack.driveUrl || curTrack.format === 'MP3' || curTrack.format === 'OGG' || curTrack.id.length > 20);
 
       if (isDriveAudio && DOM.audioEngine) {
-        if (state.isPlaying) {
+        const actuallyPlaying = !DOM.audioEngine.paused && !DOM.audioEngine.ended;
+        if (actuallyPlaying) {
           state.userInitiatedPause = true;
           DOM.audioEngine.pause();
           state.isPlaying = false;
           updatePlayPauseBtnUI(false);
-          showToast("Paused", "‣");
+          showToast("Paused", "paused-play");
         } else {
           state.userInitiatedPause = false;
           if (!DOM.audioEngine.src || DOM.audioEngine.src === '' || DOM.audioEngine.src === window.location.href) {
             playTrackAtIndex(state.currentIndex);
             return;
           }
-          DOM.audioEngine.play().catch(e => {
-            console.warn("Audio play error:", e);
-            playTrackAtIndex(state.currentIndex);
-          });
+          const playPromise = DOM.audioEngine.play();
           state.isPlaying = true;
           updatePlayPauseBtnUI(true);
-          showToast("Playing", "▐▐");
+          showToast("Playing", "playing-pause");
+          if (playPromise && typeof playPromise.then === 'function') {
+            playPromise.then(() => {
+              if (state.userInitiatedPause || DOM.audioEngine.paused) {
+                state.isPlaying = false;
+                updatePlayPauseBtnUI(false);
+                showToast("Paused", "paused-play");
+              }
+            }).catch(e => {
+              console.warn("Audio play error:", e);
+              if (e && (e.name === 'AbortError' || e.name === 'NotAllowedError' || state.userInitiatedPause)) {
+                state.isPlaying = false;
+                updatePlayPauseBtnUI(false);
+                showToast("Paused", "paused-play");
+                return;
+              }
+              playTrackAtIndex(state.currentIndex);
+            });
+          }
         }
         return;
       }
@@ -7704,7 +7787,7 @@
           }
         }
         updatePlayPauseBtnUI(state.isPlaying);
-        showToast(state.isPlaying ? "Playing" : "Paused", state.isPlaying ? "▐▐" : "‣");
+        showToast(state.isPlaying ? "Playing" : "Paused", state.isPlaying ? "playing-pause" : "paused-play");
         return;
       }
 
@@ -7717,7 +7800,7 @@
           ytPlayer.pauseVideo();
           state.isPlaying = false;
           updatePlayPauseBtnUI(false);
-          showToast("Paused", "‣");
+          showToast("Paused", "paused-play");
         } else {
           state.userInitiatedPause = false;
           wasPlayingBeforeViewportExit = false;
@@ -7725,14 +7808,14 @@
           state.isPlaying = true;
           consecutiveErrors = 0;
           updatePlayPauseBtnUI(true);
-          showToast("Playing", "▐▐");
+          showToast("Playing", "playing-pause");
         }
       } catch (e) {
         console.warn("[Slowedfy] Play/Pause toggle error:", e);
         state.isPlaying = !state.isPlaying;
         state.userInitiatedPause = !state.isPlaying;
         updatePlayPauseBtnUI(state.isPlaying);
-        showToast(state.isPlaying ? "Playing" : "Paused", state.isPlaying ? "▐▐" : "‣");
+        showToast(state.isPlaying ? "Playing" : "Paused", state.isPlaying ? "playing-pause" : "paused-play");
       }
     }
 
@@ -9411,7 +9494,7 @@
             state.playlist = mergedPlaylist;
             if (state.activePlaylistId === PLAYLIST_ID) {
               try {
-                localStorage.setItem('slowedfy_drive_master_v22', JSON.stringify(mergedPlaylist));
+                localStorage.setItem('slowedfy_drive_master_v23', JSON.stringify(mergedPlaylist));
               } catch (e) {}
             }
 
@@ -9537,7 +9620,7 @@
         state.originalPlaylist = [...latest];
         if (state.activePlaylistId === PLAYLIST_ID) {
           try {
-            localStorage.setItem('slowedfy_drive_master_v22', JSON.stringify(latest));
+            localStorage.setItem('slowedfy_drive_master_v23', JSON.stringify(latest));
           } catch (e) {}
         }
 
@@ -10182,7 +10265,8 @@
         localStorage.removeItem('slowedfy_drive_master_v19'); // Invalidate v19 so all users receive newly added Alfaaz song
         localStorage.removeItem('slowedfy_drive_master_v20'); // Invalidate v20 so all users receive newly added Tum Ho Toh song
         localStorage.removeItem('slowedfy_drive_master_v21'); // Invalidate v21 so all users receive newly added Hai Dil Ye Mera song
-        const saved = localStorage.getItem('slowedfy_drive_master_v22');
+        localStorage.removeItem('slowedfy_drive_master_v22'); // Invalidate v22 so all users receive newly added Hadh Se song
+        const saved = localStorage.getItem('slowedfy_drive_master_v23');
         if (saved) {
           const parsed = JSON.parse(saved);
           if (Array.isArray(parsed) && parsed.length >= OFFICIAL_PLAYLIST.length) {
