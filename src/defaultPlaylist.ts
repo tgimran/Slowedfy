@@ -1,6 +1,6 @@
 // Auto-generated Slowedfy Master Library from Google Drive Folder: 194R85uwyR_UyKRn6RC9xGsmN87kNC4bF
-// Total Tracks: 126 (Newest Uploads First)
-// Verified at: 2026-12-05T07:35:00.000Z
+// Total Tracks: 127 (Newest Uploads First)
+// Verified at: 2026-12-06T08:15:00.000Z
 
 export interface PlaylistItem {
   id: string;
@@ -37,6 +37,25 @@ export const AESTHETIC_ARTWORKS: string[] = [
 ];
 
 export const OFFICIAL_PLAYLIST: PlaylistItem[] = [
+  {
+    "id": "1NkbRBwQp843G-gcK9VzlgrMYrEnLMCn6",
+    "originalFilename": "Thoda Thoda Pyaar│Stebin Ben│Nilesh Ahuja│(Slowed + Reverb) By Beat Badge × Slowedfy.mp3",
+    "title": "Thoda Thoda Pyaar│Stebin Ben│Nilesh Ahuja│(Slowed + Reverb) By Beat Badge × Slowedfy",
+    "artist": "Beat Badge x Slowedfy",
+    "album": "Slowed & Reverb Master Collection",
+    "duration": "04:23",
+    "seconds": 263,
+    "format": "MP3",
+    "quality": "320 kbps HQ Audio",
+    "size": "4.7 MB",
+    "date": "6 Dec 2026",
+    "uploadTime": 1796544625163,
+    "streamUrl": "/api/stream?id=1NkbRBwQp843G-gcK9VzlgrMYrEnLMCn6",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1NkbRBwQp843G-gcK9VzlgrMYrEnLMCn6&export=download",
+    "thumb": "/covers/thumbs/1NkbRBwQp843G-gcK9VzlgrMYrEnLMCn6.jpg",
+    "hdThumb": "/covers/1NkbRBwQp843G-gcK9VzlgrMYrEnLMCn6.jpg",
+    "isPremiere": false
+  },
   {
     "id": "1GDKV2rFNws80mwEor3G3Jfk0ZqJhO_Ml",
     "originalFilename": "Hadh Se│Jubin Nautiyal│Aditya Dev│Rahul Mishra│Prince Dubey│(Slowed + Reverb) By Beat Badge × Slowedfy.mp3",
