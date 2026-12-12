@@ -1,6 +1,6 @@
 // Auto-generated Slowedfy Master Library from Google Drive Folder: 194R85uwyR_UyKRn6RC9xGsmN87kNC4bF
-// Total Tracks: 127 (Newest Uploads First)
-// Verified at: 2026-12-06T08:15:00.000Z
+// Total Tracks: 128 (Newest Uploads First)
+// Verified at: 2026-12-12T11:24:00.000Z
 
 export interface PlaylistItem {
   id: string;
@@ -37,6 +37,25 @@ export const AESTHETIC_ARTWORKS: string[] = [
 ];
 
 export const OFFICIAL_PLAYLIST: PlaylistItem[] = [
+  {
+    "id": "1Q5PYGTPrm4JykC22leq5HrnMPw0Z02ij",
+    "originalFilename": "Meri Aashiqui│Jubin Nautiyal│Rochak Kohli│(Slowed + Reverb) By Beat Badge × Slowedfy.mp3",
+    "title": "Meri Aashiqui│Jubin Nautiyal│Rochak Kohli│(Slowed + Reverb) By Beat Badge × Slowedfy",
+    "artist": "Beat Badge x Slowedfy",
+    "album": "Slowed & Reverb Master Collection",
+    "duration": "05:00",
+    "seconds": 300,
+    "format": "MP3",
+    "quality": "320 kbps HQ Audio",
+    "size": "5.8 MB",
+    "date": "12 Dec 2026",
+    "uploadTime": 1797074451637,
+    "streamUrl": "/api/stream?id=1Q5PYGTPrm4JykC22leq5HrnMPw0Z02ij",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1Q5PYGTPrm4JykC22leq5HrnMPw0Z02ij&export=download",
+    "thumb": "/covers/thumbs/1Q5PYGTPrm4JykC22leq5HrnMPw0Z02ij.jpg",
+    "hdThumb": "/covers/1Q5PYGTPrm4JykC22leq5HrnMPw0Z02ij.jpg",
+    "isPremiere": false
+  },
   {
     "id": "1NkbRBwQp843G-gcK9VzlgrMYrEnLMCn6",
     "originalFilename": "Thoda Thoda Pyaar│Stebin Ben│Nilesh Ahuja│(Slowed + Reverb) By Beat Badge × Slowedfy.mp3",
