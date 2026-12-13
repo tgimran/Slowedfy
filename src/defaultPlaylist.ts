@@ -1,6 +1,6 @@
 // Auto-generated Slowedfy Master Library from Google Drive Folder: 194R85uwyR_UyKRn6RC9xGsmN87kNC4bF
-// Total Tracks: 128 (Newest Uploads First)
-// Verified at: 2026-12-12T11:24:00.000Z
+// Total Tracks: 129 (Newest Uploads First)
+// Verified at: 2026-12-13T11:20:00.000Z
 
 export interface PlaylistItem {
   id: string;
@@ -37,6 +37,25 @@ export const AESTHETIC_ARTWORKS: string[] = [
 ];
 
 export const OFFICIAL_PLAYLIST: PlaylistItem[] = [
+  {
+    "id": "1M-5lF-hFn-bhCtgVVrBTN8xO6Dm3DBwC",
+    "originalFilename": "Dil Jaaniye│Tulsi Kumar│Jubin Nautiyal│(Slowed + Reverb) By Beat Badge × Slowedfy.mp3",
+    "title": "Dil Jaaniye│Tulsi Kumar│Jubin Nautiyal│(Slowed + Reverb) By Beat Badge × Slowedfy",
+    "artist": "Beat Badge x Slowedfy",
+    "album": "Slowed & Reverb Master Collection",
+    "duration": "05:03",
+    "seconds": 303,
+    "format": "MP3",
+    "quality": "320 kbps HQ Audio",
+    "size": "5.6 MB",
+    "date": "13 Dec 2026",
+    "uploadTime": 1797160715046,
+    "streamUrl": "/api/stream?id=1M-5lF-hFn-bhCtgVVrBTN8xO6Dm3DBwC",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1M-5lF-hFn-bhCtgVVrBTN8xO6Dm3DBwC&export=download",
+    "thumb": "/covers/thumbs/1M-5lF-hFn-bhCtgVVrBTN8xO6Dm3DBwC.jpg",
+    "hdThumb": "/covers/1M-5lF-hFn-bhCtgVVrBTN8xO6Dm3DBwC.jpg",
+    "isPremiere": false
+  },
   {
     "id": "1Q5PYGTPrm4JykC22leq5HrnMPw0Z02ij",
     "originalFilename": "Meri Aashiqui│Jubin Nautiyal│Rochak Kohli│(Slowed + Reverb) By Beat Badge × Slowedfy.mp3",
