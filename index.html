@@ -736,7 +736,7 @@
        ========================================================================== */
     .stage-container {
       display: grid;
-      grid-template-columns: 1.22fr 0.98fr;
+      grid-template-columns: minmax(0, 1.22fr) minmax(0, 0.98fr);
       gap: 2.75rem;
       align-items: start;
       margin-bottom: 1.25rem;
@@ -744,7 +744,7 @@
 
     @media (max-width: 1024px) {
       .stage-container {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: 2rem;
       }
     }
@@ -1171,6 +1171,8 @@
       flex-direction: column;
       gap: 1.25rem;
       height: 100%;
+      min-width: 0;
+      max-width: 100%;
     }
 
     .playlist-card {
@@ -1178,21 +1180,35 @@
       display: flex;
       flex-direction: column;
       height: 460px;
+      width: 100%;
+      min-width: 0;
+      max-width: 100%;
+      overflow: hidden;
     }
 
     .playlist-card-header {
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 0.6rem;
       margin-bottom: 1rem;
       padding-bottom: 0.75rem;
       border-bottom: 1px solid var(--glass-border-subtle);
+      flex-shrink: 0;
+      min-width: 0;
+    }
+
+    .playlist-card-header > .sync-actions-wrap {
+      flex-shrink: 0;
     }
 
     .playlist-title-wrap {
       display: flex;
       align-items: center;
       gap: 0.5rem;
+      min-width: 0;
+      flex: 1 1 auto;
+      overflow: hidden;
     }
 
     .playlist-title {
@@ -1201,6 +1217,10 @@
       letter-spacing: -0.02em;
       color: #ffffff;
       opacity: 1;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
     }
 
     .playlist-count-badge {
@@ -1210,11 +1230,14 @@
       background: rgba(255, 255, 255, 0.1);
       color: var(--text-secondary);
       font-weight: 600;
+      white-space: nowrap;
+      flex-shrink: 0;
     }
 
     .search-box {
       position: relative;
       margin-bottom: 0.85rem;
+      flex-shrink: 0;
     }
 
     .search-input {
@@ -1250,6 +1273,7 @@
       overflow-y: auto;
       padding-right: 4px;
       flex: 1;
+      min-height: 0;
       display: flex;
       flex-direction: column;
       gap: 0.4rem;
@@ -3481,16 +3505,61 @@
     .playlist-library-bar {
       display: flex;
       align-items: center;
-      gap: 0.4rem;
+      flex-wrap: nowrap;
+      gap: 0;
       margin-bottom: 0.6rem;
-      overflow-x: auto;
-      scrollbar-width: none;
-      -ms-overflow-style: none;
-      padding-bottom: 1px;
+      flex-shrink: 0;
+      width: 100%;
+      min-width: 0;
+      max-width: 100%;
+      position: relative;
     }
 
-    .playlist-library-bar::-webkit-scrollbar {
+    .playlist-library-scroll {
+      display: flex;
+      align-items: center;
+      flex-wrap: nowrap;
+      gap: 0.4rem;
+      flex: 1 1 auto;
+      min-width: 0;
+      overflow-x: auto;
+      overflow-y: hidden;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior-x: contain;
+      padding: 1px 0.45rem 1px 0;
+      scroll-behavior: smooth;
+    }
+
+    .playlist-library-scroll::-webkit-scrollbar {
       display: none;
+    }
+
+    .playlist-library-scroll.can-scroll-right {
+      -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent 100%);
+      mask-image: linear-gradient(to right, #000 calc(100% - 24px), transparent 100%);
+    }
+
+    .playlist-library-scroll.can-scroll-left {
+      -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 20px, #000 100%);
+      mask-image: linear-gradient(to right, transparent 0%, #000 20px, #000 100%);
+    }
+
+    .playlist-library-scroll.can-scroll-left.can-scroll-right {
+      -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 20px, #000 calc(100% - 24px), transparent 100%);
+      mask-image: linear-gradient(to right, transparent 0%, #000 20px, #000 calc(100% - 24px), transparent 100%);
+    }
+
+    .playlist-create-fixed {
+      display: inline-flex;
+      align-items: center;
+      flex: 0 0 auto;
+      flex-shrink: 0;
+      padding-left: 0.42rem;
+      border-left: 1px solid rgba(255, 255, 255, 0.1);
+      position: relative;
+      z-index: 2;
     }
 
     .lib-tab-btn {
@@ -3548,10 +3617,10 @@
     }
 
     .lib-tab-btn.is-create-btn {
-      margin-left: auto;
-      background: rgba(244, 63, 94, 0.12);
-      border-color: rgba(251, 113, 133, 0.34);
+      background: rgba(244, 63, 94, 0.16);
+      border-color: rgba(251, 113, 133, 0.38);
       color: #ffd6de;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.14);
     }
 
     .lib-tab-btn.is-create-btn:hover {
@@ -3569,47 +3638,61 @@
     .custom-playlists-strip {
       display: none;
       align-items: center;
-      gap: 0.35rem;
-      margin-bottom: 0.55rem;
-      overflow-x: auto;
-      scrollbar-width: none;
-      -ms-overflow-style: none;
-      padding-bottom: 2px;
+      flex-wrap: nowrap;
+      gap: 0.4rem;
+      flex-shrink: 0;
+      margin: 0;
+      padding: 0;
     }
 
     .custom-playlists-strip.has-items {
-      display: flex;
-    }
-
-    .custom-playlists-strip::-webkit-scrollbar {
-      display: none;
+      display: inline-flex;
     }
 
     .custom-pl-tab {
       display: inline-flex;
       align-items: center;
-      gap: 0.35rem;
-      min-height: 29px;
-      max-width: 170px;
-      padding: 0.26rem 0.62rem;
-      border-radius: 9px;
-      background: rgba(255, 255, 255, 0.045);
-      border: 1px solid rgba(255, 255, 255, 0.11);
+      justify-content: center;
+      gap: 0.32rem;
+      min-height: 32px;
+      max-width: 156px;
+      min-width: 0;
+      overflow: hidden;
+      padding: 0.32rem 0.68rem;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
       color: var(--text-secondary);
       font-family: inherit;
-      font-size: 0.73rem;
+      font-size: 0.75rem;
       font-weight: 600;
+      line-height: 1;
       white-space: nowrap;
       flex-shrink: 0;
       cursor: pointer;
       touch-action: manipulation;
-      transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+      transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.14s ease;
+    }
+
+    .custom-pl-tab:active {
+      transform: scale(0.97);
+    }
+
+    .custom-pl-tab:focus-visible {
+      outline: 2px solid var(--accent-cyan, #fb923c);
+      outline-offset: 2px;
     }
 
     .custom-pl-tab-name {
+      min-width: 0;
+      flex: 0 1 auto;
       overflow: hidden;
       text-overflow: ellipsis;
       white-space: nowrap;
+    }
+
+    .custom-pl-tab .lib-tab-count {
+      flex-shrink: 0;
     }
 
     .custom-pl-tab:hover {
@@ -3622,6 +3705,7 @@
       background: rgba(251, 146, 60, 0.18);
       border-color: rgba(251, 146, 60, 0.52);
       color: #ffffff;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.24), inset 0 1px 1px rgba(255, 255, 255, 0.2);
     }
 
     .custom-playlist-toolbar {
@@ -3630,6 +3714,9 @@
       justify-content: space-between;
       gap: 0.5rem;
       margin-bottom: 0.6rem;
+      flex-shrink: 0;
+      min-width: 0;
+      max-width: 100%;
       padding: 0.42rem 0.6rem;
       border-radius: 10px;
       background: rgba(255, 255, 255, 0.05);
@@ -3641,6 +3728,7 @@
     }
 
     .custom-pl-toolbar-title {
+      flex: 1 1 auto;
       font-size: 0.78rem;
       font-weight: 700;
       color: #ffffff;
@@ -3977,10 +4065,39 @@
         height: 48px;
       }
 
-      .lib-tab-btn {
-        min-height: 36px;
-        padding: 0.36rem 0.64rem;
-        font-size: 0.74rem;
+      .playlist-library-scroll,
+      .custom-playlists-strip {
+        gap: 0.3rem;
+      }
+
+      .playlist-library-scroll {
+        padding-right: 0.32rem;
+      }
+
+      .playlist-create-fixed {
+        padding-left: 0.32rem;
+      }
+
+      .lib-tab-btn,
+      .custom-pl-tab {
+        min-height: 34px;
+        padding: 0.32rem 0.5rem;
+        gap: 0.26rem;
+        font-size: 0.72rem;
+      }
+
+      .custom-pl-tab {
+        max-width: 132px;
+      }
+
+      .lib-tab-btn svg {
+        width: 12px;
+        height: 12px;
+        flex-shrink: 0;
+      }
+
+      .lib-tab-count {
+        font-size: 0.66rem;
       }
 
       .playlist-item {
@@ -3997,6 +4114,10 @@
       .custom-playlist-toolbar {
         flex-wrap: wrap;
         gap: 0.4rem;
+      }
+
+      .custom-pl-toolbar-title {
+        max-width: 100%;
       }
     }
 
@@ -4233,26 +4354,29 @@
           </div>
 
           <div class="playlist-library-bar" role="tablist" aria-label="Playlist library views">
-            <button type="button" class="lib-tab-btn active" id="lib-view-all-btn" role="tab" aria-selected="true">
-              <span>All Songs</span>
-            </button>
-            <button type="button" class="lib-tab-btn is-liked-tab" id="lib-view-liked-btn" role="tab" aria-selected="false">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 20.6c-.3 0-.6-.1-.84-.3C6.14 16.36 2.8 13.38 2.8 9.45 2.8 6.46 5.14 4.2 8.05 4.2c1.66 0 3.22.78 3.95 2.02.73-1.24 2.29-2.02 3.95-2.02 2.91 0 5.25 2.26 5.25 5.25 0 3.93-3.34 6.91-8.36 10.85-.24.2-.54.3-.84.3z"/>
-              </svg>
-              <span>Liked Songs</span>
-              <span class="lib-tab-count" id="liked-songs-count">(0)</span>
-            </button>
-            <button type="button" class="lib-tab-btn is-create-btn" id="create-playlist-btn" title="Create a new custom playlist">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <line x1="12" y1="5" x2="12" y2="19"/>
-                <line x1="5" y1="12" x2="19" y2="12"/>
-              </svg>
-              <span>Create Playlist</span>
-            </button>
+            <div class="playlist-library-scroll" id="playlist-library-scroll">
+              <button type="button" class="lib-tab-btn active" id="lib-view-all-btn" role="tab" aria-selected="true">
+                <span>All Songs</span>
+              </button>
+              <button type="button" class="lib-tab-btn is-liked-tab" id="lib-view-liked-btn" role="tab" aria-selected="false">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 20.6c-.3 0-.6-.1-.84-.3C6.14 16.36 2.8 13.38 2.8 9.45 2.8 6.46 5.14 4.2 8.05 4.2c1.66 0 3.22.78 3.95 2.02.73-1.24 2.29-2.02 3.95-2.02 2.91 0 5.25 2.26 5.25 5.25 0 3.93-3.34 6.91-8.36 10.85-.24.2-.54.3-.84.3z"/>
+                </svg>
+                <span>Liked Songs</span>
+                <span class="lib-tab-count" id="liked-songs-count">(0)</span>
+              </button>
+              <div class="custom-playlists-strip" id="custom-playlists-strip" role="none" aria-label="Your custom playlists"></div>
+            </div>
+            <div class="playlist-create-fixed">
+              <button type="button" class="lib-tab-btn is-create-btn" id="create-playlist-btn" title="Create a new custom playlist" aria-label="Create Playlist">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="12" y1="5" x2="12" y2="19"/>
+                  <line x1="5" y1="12" x2="19" y2="12"/>
+                </svg>
+                <span class="create-btn-label">Create Playlist</span>
+              </button>
+            </div>
           </div>
-
-          <div class="custom-playlists-strip" id="custom-playlists-strip" aria-label="Your custom playlists"></div>
 
           <div class="custom-playlist-toolbar" id="custom-playlist-toolbar">
             <span class="custom-pl-toolbar-title" id="custom-pl-toolbar-title">Custom Playlist</span>
@@ -4828,7 +4952,7 @@
         <h3 id="delete-playlist-modal-title" style="font-size: 1.08rem; font-weight: 700;">Delete Playlist</h3>
         <button type="button" class="glass-btn header-btn" id="close-delete-playlist-btn" aria-label="Close modal">✕</button>
       </div>
-      <p id="delete-playlist-message" style="font-size: 0.86rem; color: var(--text-secondary); line-height: 1.5; margin: 0;">Are you sure you want to delete this playlist? Songs will remain available in the main library.</p>
+      <p id="delete-playlist-message" style="font-size: 0.86rem; color: var(--text-secondary); line-height: 1.5; margin: 0; overflow-wrap: anywhere;">Are you sure you want to delete this playlist? Songs will remain available in the main library.</p>
       <div class="pl-modal-footer">
         <button type="button" class="pl-modal-btn" id="cancel-delete-playlist-btn">Cancel</button>
         <button type="button" class="pl-modal-btn danger" id="confirm-delete-playlist-btn">Delete Playlist</button>
@@ -8178,12 +8302,47 @@
       return state.playlist.map((_, idx) => idx);
     }
 
+    let playlistScrollRafId = null;
+    function updatePlaylistScrollEdges() {
+      if (playlistScrollRafId !== null) return;
+      playlistScrollRafId = requestAnimationFrame(() => {
+        playlistScrollRafId = null;
+        const scroller = document.getElementById('playlist-library-scroll');
+        if (!scroller) return;
+        const maxScroll = Math.max(0, scroller.scrollWidth - scroller.clientWidth);
+        scroller.classList.toggle('can-scroll-left', scroller.scrollLeft > 2);
+        scroller.classList.toggle('can-scroll-right', maxScroll > 2 && scroller.scrollLeft < maxScroll - 2);
+      });
+    }
+
+    function scrollActiveLibraryTabIntoView() {
+      const scroller = document.getElementById('playlist-library-scroll');
+      if (!scroller) return;
+      let activeTab = null;
+      if (state.activeLibraryView === 'custom' && state.activeCustomPlaylistId && DOM.customPlaylistsStrip) {
+        activeTab = DOM.customPlaylistsStrip.querySelector('.custom-pl-tab.active');
+      } else if (state.activeLibraryView === 'liked' && DOM.libViewLikedBtn) {
+        activeTab = DOM.libViewLikedBtn;
+      } else if (DOM.libViewAllBtn) {
+        activeTab = DOM.libViewAllBtn;
+      }
+      if (!activeTab) return;
+      const scrollerRect = scroller.getBoundingClientRect();
+      const tabRect = activeTab.getBoundingClientRect();
+      if (tabRect.left < scrollerRect.left + 8 || tabRect.right > scrollerRect.right - 8) {
+        const targetLeft = scroller.scrollLeft + (tabRect.left - scrollerRect.left) - (scrollerRect.width - tabRect.width) / 2;
+        scroller.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
+      }
+      updatePlaylistScrollEdges();
+    }
+
     function renderCustomPlaylistsStrip() {
       const strip = DOM.customPlaylistsStrip;
       if (!strip) return;
       if (!state.customPlaylists || state.customPlaylists.length === 0) {
         strip.innerHTML = '';
         strip.classList.remove('has-items');
+        updatePlaylistScrollEdges();
         return;
       }
 
@@ -8203,6 +8362,7 @@
       });
       strip.innerHTML = '';
       strip.appendChild(frag);
+      updatePlaylistScrollEdges();
     }
 
     function updateLibraryBarUI() {
@@ -8237,6 +8397,7 @@
           DOM.customPlaylistToolbar.classList.add('visible');
           if (DOM.customPlToolbarTitle) {
             DOM.customPlToolbarTitle.textContent = activeCustom.name;
+            DOM.customPlToolbarTitle.title = activeCustom.name;
           }
         } else {
           DOM.customPlaylistToolbar.classList.remove('visible');
@@ -8246,10 +8407,13 @@
       if (DOM.playlistDisplayTitle) {
         if (state.activeLibraryView === 'liked') {
           DOM.playlistDisplayTitle.textContent = 'Liked Songs';
+          DOM.playlistDisplayTitle.title = 'Liked Songs';
         } else if (activeCustom) {
           DOM.playlistDisplayTitle.textContent = activeCustom.name;
+          DOM.playlistDisplayTitle.title = activeCustom.name;
         } else {
           DOM.playlistDisplayTitle.textContent = 'Slowedfy Playlist';
+          DOM.playlistDisplayTitle.title = 'Slowedfy Playlist';
         }
       }
 
@@ -8278,6 +8442,7 @@
         DOM.playlistSearchInput.value = '';
       }
       buildPlaylistDOM();
+      scrollActiveLibraryTabIntoView();
     }
 
     function applyPlaylistSearchFilter() {
@@ -10771,6 +10936,23 @@
         if (!tab || !tab.dataset.playlistId) return;
         setLibraryView('custom', tab.dataset.playlistId);
       });
+    }
+
+    const playlistLibraryScrollEl = document.getElementById('playlist-library-scroll');
+    if (playlistLibraryScrollEl) {
+      playlistLibraryScrollEl.addEventListener('scroll', updatePlaylistScrollEdges, { passive: true });
+      playlistLibraryScrollEl.addEventListener('wheel', (e) => {
+        if (playlistLibraryScrollEl.scrollWidth <= playlistLibraryScrollEl.clientWidth + 1) return;
+        if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+          const prev = playlistLibraryScrollEl.scrollLeft;
+          playlistLibraryScrollEl.scrollLeft += e.deltaY;
+          if (playlistLibraryScrollEl.scrollLeft !== prev) {
+            e.preventDefault();
+          }
+        }
+      }, { passive: false });
+      window.addEventListener('resize', updatePlaylistScrollEdges, { passive: true });
+      updatePlaylistScrollEdges();
     }
 
     if (DOM.customPlAddSongsBtn) {
