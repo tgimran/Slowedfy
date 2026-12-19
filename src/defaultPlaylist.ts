@@ -1,6 +1,6 @@
 // Auto-generated Slowedfy Master Library from Google Drive Folder: 194R85uwyR_UyKRn6RC9xGsmN87kNC4bF
-// Total Tracks: 129 (Newest Uploads First)
-// Verified at: 2026-12-13T11:20:00.000Z
+// Total Tracks: 130 (Newest Uploads First)
+// Verified at: 2026-12-19T07:30:00.000Z
 
 export interface PlaylistItem {
   id: string;
@@ -37,6 +37,25 @@ export const AESTHETIC_ARTWORKS: string[] = [
 ];
 
 export const OFFICIAL_PLAYLIST: PlaylistItem[] = [
+  {
+    "id": "1YEGLdV-525fqDXFwq27xuHTEbBPkobyY",
+    "originalFilename": "Kahani Suno 2.O│Kaifi Khalil│(Slowed + Reverb) By Beat Badge × Slowedfy.mp3",
+    "title": "Kahani Suno 2.O│Kaifi Khalil│(Slowed + Reverb) By Beat Badge × Slowedfy",
+    "artist": "Beat Badge x Slowedfy",
+    "album": "Slowed & Reverb Master Collection",
+    "duration": "03:07",
+    "seconds": 187,
+    "format": "MP3",
+    "quality": "320 kbps HQ Audio",
+    "size": "3.0 MB",
+    "date": "19 Dec 2026",
+    "uploadTime": 1797665331096,
+    "streamUrl": "/api/stream?id=1YEGLdV-525fqDXFwq27xuHTEbBPkobyY",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1YEGLdV-525fqDXFwq27xuHTEbBPkobyY&export=download",
+    "thumb": "/covers/thumbs/1YEGLdV-525fqDXFwq27xuHTEbBPkobyY.jpg",
+    "hdThumb": "/covers/1YEGLdV-525fqDXFwq27xuHTEbBPkobyY.jpg",
+    "isPremiere": false
+  },
   {
     "id": "1M-5lF-hFn-bhCtgVVrBTN8xO6Dm3DBwC",
     "originalFilename": "Dil Jaaniye│Tulsi Kumar│Jubin Nautiyal│(Slowed + Reverb) By Beat Badge × Slowedfy.mp3",
