@@ -1,5 +1,5 @@
 /* Slowedfy Service Worker - Offline Shell & Fast Asset Caching */
-const CACHE_NAME = 'slowedfy-v20';
+const CACHE_NAME = 'slowedfy-v21';
 const MEDIA_NOTIFICATION_TAG = 'slowedfy-media-controls';
 const PRECACHE_ASSETS = [
   '/',
