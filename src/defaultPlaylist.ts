@@ -1,6 +1,6 @@
 // Auto-generated Slowedfy Master Library from Google Drive Folder: 194R85uwyR_UyKRn6RC9xGsmN87kNC4bF
-// Total Tracks: 130 (Newest Uploads First)
-// Verified at: 2026-12-19T07:30:00.000Z
+// Total Tracks: 131 (Newest Uploads First)
+// Verified at: 2026-12-20T09:50:00.000Z
 
 export interface PlaylistItem {
   id: string;
@@ -37,6 +37,25 @@ export const AESTHETIC_ARTWORKS: string[] = [
 ];
 
 export const OFFICIAL_PLAYLIST: PlaylistItem[] = [
+  {
+    "id": "1wAi9PVOeg8dOjff57_sIh-LvngJLxsRB",
+    "originalFilename": "Tu hai kahan│AUR│(Slowed + Reverb) By Beat Badge × Slowedfy.mp3",
+    "title": "Tu hai kahan│AUR│(Slowed + Reverb) By Beat Badge × Slowedfy",
+    "artist": "Beat Badge x Slowedfy",
+    "album": "Slowed & Reverb Master Collection",
+    "duration": "04:42",
+    "seconds": 282,
+    "format": "MP3",
+    "quality": "320 kbps HQ Audio",
+    "size": "5.0 MB",
+    "date": "20 Dec 2026",
+    "uploadTime": 1797759206600,
+    "streamUrl": "/api/stream?id=1wAi9PVOeg8dOjff57_sIh-LvngJLxsRB",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1wAi9PVOeg8dOjff57_sIh-LvngJLxsRB&export=download",
+    "thumb": "/covers/thumbs/1wAi9PVOeg8dOjff57_sIh-LvngJLxsRB.jpg",
+    "hdThumb": "/covers/1wAi9PVOeg8dOjff57_sIh-LvngJLxsRB.jpg",
+    "isPremiere": false
+  },
   {
     "id": "1YEGLdV-525fqDXFwq27xuHTEbBPkobyY",
     "originalFilename": "Kahani Suno 2.O│Kaifi Khalil│(Slowed + Reverb) By Beat Badge × Slowedfy.mp3",
