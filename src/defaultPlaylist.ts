@@ -1,6 +1,6 @@
 // Auto-generated Slowedfy Master Library from Google Drive Folder: 194R85uwyR_UyKRn6RC9xGsmN87kNC4bF
-// Total Tracks: 131 (Newest Uploads First)
-// Verified at: 2026-12-20T09:50:00.000Z
+// Total Tracks: 132 (Newest Uploads First)
+// Verified at: 2026-12-26T10:05:00.000Z
 
 export interface PlaylistItem {
   id: string;
@@ -37,6 +37,25 @@ export const AESTHETIC_ARTWORKS: string[] = [
 ];
 
 export const OFFICIAL_PLAYLIST: PlaylistItem[] = [
+  {
+    "id": "1H0mDUWeNU0cvjubrHCMAo3VE3YS-hVOc",
+    "originalFilename": "Teri Umeed Tera Intezar Unplugged Cover│Anurag Abhishek│(Slowed + Reverb) By Beat Badge × Slowedfy.mp3",
+    "title": "Teri Umeed Tera Intezar Unplugged Cover│Anurag Abhishek│(Slowed + Reverb) By Beat Badge × Slowedfy",
+    "artist": "Beat Badge x Slowedfy",
+    "album": "Slowed & Reverb Master Collection",
+    "duration": "03:07",
+    "seconds": 187,
+    "format": "MP3",
+    "quality": "320 kbps HQ Audio",
+    "size": "3.5 MB",
+    "date": "26 Dec 2026",
+    "uploadTime": 1798279390937,
+    "streamUrl": "/api/stream?id=1H0mDUWeNU0cvjubrHCMAo3VE3YS-hVOc",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1H0mDUWeNU0cvjubrHCMAo3VE3YS-hVOc&export=download",
+    "thumb": "/covers/thumbs/1H0mDUWeNU0cvjubrHCMAo3VE3YS-hVOc.jpg",
+    "hdThumb": "/covers/1H0mDUWeNU0cvjubrHCMAo3VE3YS-hVOc.jpg",
+    "isPremiere": false
+  },
   {
     "id": "1wAi9PVOeg8dOjff57_sIh-LvngJLxsRB",
     "originalFilename": "Tu hai kahan│AUR│(Slowed + Reverb) By Beat Badge × Slowedfy.mp3",
